@@ -1,16 +1,9 @@
-# new_app
+# RAIHAN RAHMADINI PUTRI
 
-A new Flutter project.
+Profile Page
 
-## Getting Started
+<img width="1916" height="906" alt="image" src="https://github.com/user-attachments/assets/74e0f7fd-b23c-4bc8-9290-23ebbc394e1a" />
 
-This project is a starting point for a Flutter application.
+<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/1dd1481d-52c9-4ab3-82cd-aaa72d3aaca7" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1919" height="903" alt="image" src="https://github.com/user-attachments/assets/0023f4ad-c1a2-4ff7-a5fc-da5896389e36" />
